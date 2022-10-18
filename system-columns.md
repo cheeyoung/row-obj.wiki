@@ -1,5 +1,5 @@
 ### 
-[System Columns of a Siebel Table](https://docs.oracle.com/cd/F26413_33/books/ConfigApps/c-System-Columns-of-a-Siebel-Table-as1025057.html#as1025057) (22.9)
+[System Columns of a Siebel Table](https://docs.oracle.com/cd/F26413_34/books/ConfigApps/c-System-Columns-of-a-Siebel-Table-as1025057.html#as1025057)
   
 |<b>Column</b>|<b>Description</b>|
 |-|-|
