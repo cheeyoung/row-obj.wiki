@@ -1,3 +1,8 @@
+|||
+|-|-|
+|DB_LAST_UPD|8.0|
+|DB_LAST_UPD_SRC|8.0|
+  
 ### 
 [System Columns of a Siebel Table](https://docs.oracle.com/cd/F26413_34/books/ConfigApps/c-System-Columns-of-a-Siebel-Table-as1025057.html#as1025057)
   
@@ -10,3 +15,6 @@
 |LAST_UPD_BY||
 |DB_LAST_UPD||
 |PAR_ROW_ID||
+  
+[What's New in This Release](https://docs.oracle.com/cd/B40099_02/books/EIMAdm/EIMAdm_WhatsNew.html#wp1004375)  
+[Fields That Cannot Be Updated](https://docs.oracle.com/cd/B40099_02/books/EIMAdm/EIMAdm_ImportData11.html#wp1005603)
