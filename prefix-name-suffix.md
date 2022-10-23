@@ -11,3 +11,5 @@
 > Siebel CRM uses the term base table to describe the following object definitions: ...
     
 [Naming Format for a Siebel Table](https://docs.oracle.com/cd/F26413_33/books/ConfigApps/c-Naming-Format-for-a-Siebel-Table-as1052840.html#as1052840)
+  
+[EIM Table Naming Conventions](https://docs.oracle.com/cd/F26413_34/books/EIMAdm/c-EIM-Table-Naming-Conventions-is1005273.html#is1005273)
