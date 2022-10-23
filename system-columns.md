@@ -1,7 +1,7 @@
-|||
+||Added|
 |-|-|
-|DB_LAST_UPD|8.0|
-|DB_LAST_UPD_SRC|8.0|
+|DB_LAST_UPD|Business application 8.0|
+|DB_LAST_UPD_SRC||
   
 ### 
 [System Columns of a Siebel Table](https://docs.oracle.com/cd/F26413_34/books/ConfigApps/c-System-Columns-of-a-Siebel-Table-as1025057.html#as1025057)
