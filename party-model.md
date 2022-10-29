@@ -1,3 +1,16 @@
+S_PARTY
+|ROW_ID|...|PARTY_TYPE_CD|...|
+|-|-|-|-|
+|||||
+  
+|ROW_ID|...|PAR_ROW_ID|...|
+|-|-|-|-|
+|||||
+  
+|ROW_ID|...|PAR_ROW_ID|...|
+|-|-|-|-|
+|||||
+  
 ### 
 [How the S_Party Table Controls Access](https://docs.oracle.com/cd/F26413_34/books/ConfigApps/c-How-the-S-Party-Table-Controls-Access-as1023062.html#as1023062)
 > The party model organizes entities such as Person, Organization, Position, and Household. A party always represents a single person or a group that Siebel CRM can translate to a set of people, such as a company or a household. Siebel data access technology uses this party model. Some parts of the data objects layer use the party model to abstract the difference between people, companies, households, and other legal entities. This model covers the relationships that exist between your company and people, such as contacts, employees, partner employees, and users, and other businesses, such as accounts, divisions, organizations, and partners. Siebel CRM uses the S_PARTY table as the base table for this access. The Siebel schema implicitly joins related tables as extension tables.  
