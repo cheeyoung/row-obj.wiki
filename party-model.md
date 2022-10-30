@@ -1,12 +1,14 @@
-S_PARTY
+S_PARTY table (base table for the access)
 |ROW_ID|...|PARTY_TYPE_CD|...|
 |-|-|-|-|
 |||||
   
+A party table (for party data, an extension table to the S_PARTY table) 
 |ROW_ID|...|PAR_ROW_ID|...|
 |-|-|-|-|
 |||||
   
+An extension table to the party table
 |ROW_ID|...|PAR_ROW_ID|...|
 |-|-|-|-|
 |||||
